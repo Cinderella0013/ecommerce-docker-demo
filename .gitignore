@@ -1,0 +1,17 @@
+# ไม่เอา node_modules (เพราะเรา install ใหม่ได้เสมอ)
+**/node_modules/
+
+# ไม่เอาไฟล์ผลลัพธ์การ Build
+**/dist/
+**/build/
+
+# ไม่เอาไฟล์ Log ต่างๆ
+*.log
+npm-debug.log*
+
+# ไม่เอาไฟล์ตั้งค่า Environment ส่วนตัว (ถ้ามี)
+.env
+
+# ไม่เอาไฟล์ขยะของระบบ
+.DS_Store
+Thumbs.db
